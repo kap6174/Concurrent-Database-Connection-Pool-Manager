@@ -1,4 +1,4 @@
-# Concurrent Database Connection Pool Manager
+# SyncPool - Concurrent Database Connection Pool Manager
 
 ## **Program Description**
 
